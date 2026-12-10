@@ -6,4 +6,4 @@ Currently training a CDM model for ultrasound imaging.
 
 I always love explaining my code so if anything looks interesting to you do not hesitate to reach out.
 
-I am also very open to collaborating on a variety of projects
+email: edcope@ncsu.edu
